@@ -77,7 +77,9 @@ const T = {
   "wa.msg":"प्रार्थना अनुरोध"
  }
 };
-const ES = {"ev.now":"Culto en curso","copied":"Copiado","wa.msg":"Petición de oración","ck.title":"Esta web no usa cookies","ck.text":"Solo recordamos tu idioma en tu dispositivo y contamos las visitas sin cookies ni datos personales. Google Maps solo se carga si tú lo pides.","ck.ok":"Entendido","ck.more":"Política de cookies"};
+Object.assign(T.en,{"nav.xmas": "Christmas", "hdr.xmas": "Christmas · 25 Dec", "x.kicker": "Special Christmas celebration", "x.title": "Merry Christmas 2026", "x.p": "Nepali Church Barcelona warmly welcomes you to our Christmas Celebration Program as we come together to celebrate the birth of our Lord and Saviour, Jesus Christ. It will be a special time of worship, praise, fellowship and blessing.", "x.date": "Friday, 25 December 2026", "x.live": "The celebration has begun! We are together until 15:00.", "x.done": "Thank you for celebrating with us! Merry Christmas and God bless you.", "x.bring": "Come with your family and friends!", "x.rsvp": "Confirm on WhatsApp", "x.more": "The Good News", "x.msg": "Hello, we will come to the Christmas celebration on 25 December.", "g.kicker": "The Good News of Christmas", "g.title": "Why was Jesus Christ born among us?", "g.q1": "For unto you is born this day in the city of David a Saviour, which is Christ the Lord.", "g.q1c": "Luke 2:11", "g.q2": "I am the way, the truth, and the life: no man cometh unto the Father, but by me.", "g.q2c": "John 14:6", "g.truths": "Main truths of the Gospel", "g.t1": "Why do we need salvation?", "g.p1": "Because humanity sinned, our relationship with God was broken. Sin separated us from Him and brought death.", "g.c1": "Romans 3:23", "g.t2": "The consequence of sin is death", "g.p2": "Sin is rebellion against God's holy will, and its consequence is eternal spiritual death and separation from God.", "g.c2": "Romans 6:23", "g.t3": "God showed His love for us", "g.p3": "While we were still sinners, He loved us and sent His Son Jesus Christ into the world.", "g.c3": "Romans 5:8", "g.t4": "Jesus' sacrifice on the cross and His resurrection", "g.p4": "Jesus bore the punishment for our sin, died on the cross, was buried and on the third day rose again, defeating death.", "g.c4": "1 Corinthians 15:3-4", "g.t5": "How can we receive salvation?", "g.p5": "Salvation is received by God's grace, through faith in Jesus Christ. It cannot be earned by good works or by our own effort.", "g.c5": "Ephesians 2:8-9", "g.t6": "What will your response be today?", "g.p6": "God is calling you to Himself. Repent of your sinful nature, turn back with all your heart and believe in Jesus Christ.", "g.c6": "Acts 3:19", "g.believe": "Believe in Jesus. He gives you salvation from sin, new life and eternal hope. This is the good news of God's love.", "g.prayer.t": "Prayer of faith", "g.prayer": "“O God, I confess that I have a sinful nature and that I cannot save myself by my own efforts. I believe that Jesus Christ died on the cross for my sins and rose again on the third day, defeating death. Forgive me. Help me turn away from sin and live according to your will. Lord Jesus, I put my trust in you. Be the Lord and Saviour of my life. Amen.”", "g.talk": "Did you pray this prayer? Write to us", "g.br.t": "Christmas leaflet", "g.br.note": "Tap the leaflet to see it full size."});
+Object.assign(T.ne,{"nav.xmas": "ख्रीष्टमस", "hdr.xmas": "ख्रीष्टमस · डिसेम्बर २५", "x.kicker": "विशेष ख्रीष्टमस कार्यक्रम", "x.title": "ख्रीष्टमसको शुभकामना २०२६", "x.p": "नेपाली चर्च बार्सिलोना हजुरहरूको सपरिवार साथै आफन्त तथा साथीभाइहरूलाई यस २०२६ को ख्रीष्टमस कार्यक्रममा हार्दिक निमन्त्रणा साथै स्वागत गर्दछौं।", "x.date": "शुक्रबार, डिसेम्बर २५, २०२६", "x.live": "कार्यक्रम सुरु भइसकेको छ! हामी दिउँसो ३ बजेसम्म सँगै छौं।", "x.done": "हामीसँग उत्सव मनाउनुभएकोमा धन्यवाद! ख्रीष्टमसको शुभकामना, परमेश्वरले आशिष् दिनुहोस्।", "x.bring": "आफ्नो परिवार र साथीहरूसँग आउनुहोस्!", "x.rsvp": "WhatsApp मा पुष्टि गर्नुहोस्", "x.more": "सु-समाचार", "x.msg": "नमस्ते, हामी डिसेम्बर २५ को ख्रीष्टमस कार्यक्रममा आउँदैछौं।", "g.kicker": "ख्रीष्टमसको सु-समाचार", "g.title": "येशू ख्रीष्ट किन मानिसको बीचमा जन्मनुभयो?", "g.q1": "आज दाउदको सहरमा तिमीहरूका निम्ति एक जना मुक्तिदाताको जन्म भएको छ, उहाँ ख्रीष्ट प्रभु हुनुहुन्छ।", "g.q1c": "लूका २:११", "g.q2": "बाटो, सत्य र जीवन म नै हूँ। मद्वारा बाहेक कोही पनि पिताकहाँ आउन सक्दैन।", "g.q2c": "यूहन्ना १४:६", "g.truths": "सुसमाचारका मुख्य सत्यहरू", "g.t1": "हामीलाई उद्धार किन आवश्यक छ?", "g.p1": "मानिसले पाप गरेकाले परमेश्वरसँगको सम्बन्ध टुट्यो। पापले हामीलाई उहाँबाट अलग गर्‍यो र मृत्यु ल्यायो।", "g.c1": "रोमी ३:२३", "g.t2": "पापको परिणाम मृत्यु हो", "g.p2": "पाप परमेश्वरको पवित्र इच्छाविरुद्धको विद्रोह हो, र यसको परिणाम अनन्तको आत्मिक मृत्यु तथा परमेश्वरबाट छुटिनु हो।", "g.c2": "रोमी ६:२३", "g.t3": "परमेश्वरले हामी मानिसप्रति आफ्नो प्रेम देखाउनुभयो", "g.p3": "हामी पापमा हुँदा पनि उहाँले हामीलाई प्रेम गरेर आफ्नो पुत्र येशू ख्रीष्टलाई संसारमा पठाउनुभयो।", "g.c3": "रोमी ५:८", "g.t4": "येशूको क्रूसको बलिदान र पुनरुत्थान", "g.p4": "येशूले हाम्रो पापको दण्ड बोकी क्रूसमा मर्नुभयो, गाडिनुभयो र तेस्रो दिनमा मृत्युलाई जितेर पुनरुत्थान हुनुभयो।", "g.c4": "१ कोरिन्थी १५:३-४", "g.t5": "उद्धार कसरी प्राप्त गर्न सकिन्छ?", "g.p5": "उद्धार परमेश्वरको अनुग्रहद्वारा येशू ख्रीष्टमाथि विश्वास गरेर पाइन्छ। असल काम वा आफ्नै प्रयासद्वारा पाउन सकिँदैन।", "g.c5": "एफिसी २:८-९", "g.t6": "आज तपाईंको प्रतिक्रिया के हुनेछ?", "g.p6": "परमेश्वरले तपाईंलाई उहाँतर्फ बोलाउनुहुन्छ। आफ्नो पापमय स्वभावबाट पश्चात्ताप गरी हृदयबाट फर्केर येशू ख्रीष्टमाथि विश्वास गर्नुहोस्।", "g.c6": "प्रेरित ३:१९", "g.believe": "येशूमाथि विश्वास गर्नुहोस्। उहाँले तपाईंलाई पापबाट उद्धार, नयाँ जीवन र स्थायी आशा दिनुहुन्छ। परमेश्वरको प्रेम, पापबाट उद्धार र अनन्त जीवनको सु-समाचार यही नै हो।", "g.prayer.t": "विश्वासको प्रार्थना", "g.prayer": "«हे परमेश्वर, म स्वीकार गर्दछु कि म पापमय स्वभावमा छु र आफ्नै प्रयासले आफूलाई बचाउन सक्दिनँ। मेरो पापका निम्ति येशू ख्रीष्ट क्रूसमा मर्नुभयो र तेस्रो दिनमा पुनः जीवित हुनुभयो भन्ने म विश्वास गर्दछु। मलाई क्षमा गर्नुहोस्। मलाई पापबाट फर्केर तपाईंको इच्छाअनुसारको जीवन जिउन सहायता गर्नुहोस्। प्रभु येशू, म तपाईंमाथि भरोसा राख्छु। मेरो जीवनको प्रभु र मुक्तिदाता हुनुहोस्। आमेन।»", "g.talk": "यो प्रार्थना गर्नुभयो? हामीलाई लेख्नुहोस्", "g.br.t": "ख्रीष्टमस पर्चा", "g.br.note": "ठूलो हेर्न पर्चामा थिच्नुहोस्।"});
+const ES = {"day.sun":"Domingo","x.live":"¡La celebración ha comenzado! Estamos juntos hasta las 15:00.","x.msg":"Hola, vamos a venir a la celebración de Navidad del 25 de diciembre.","ev.now":"Culto en curso","copied":"Copiado","wa.msg":"Petición de oración","ck.title":"Esta web no usa cookies","ck.text":"Solo recordamos tu idioma en tu dispositivo y contamos las visitas sin cookies ni datos personales. Google Maps solo se carga si tú lo pides.","ck.ok":"Entendido","ck.more":"Política de cookies"};
 document.querySelectorAll("[data-i18n]").forEach(el=>{ES[el.dataset.i18n]=el.textContent});
 document.querySelectorAll("[data-i18n-html]").forEach(el=>{ES[el.dataset.i18nHtml]=el.innerHTML});
 document.querySelectorAll("[data-i18n-ph]").forEach(el=>{ES[el.dataset.i18nPh]=el.placeholder});
@@ -92,7 +94,7 @@ function setLang(l){
   document.querySelectorAll("[data-i18n-ph]").forEach(el=>{el.placeholder=t(el.dataset.i18nPh)});
   document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed", b.dataset.l===lang));
   try{localStorage.setItem("ncb-lang",lang)}catch(e){}
-  tick(); buildWa(); if(window.__ckFill) window.__ckFill();
+  tick(); buildWa(); xmasTick(); if(window.__ckFill) window.__ckFill();
 }
 document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.l)));
 
@@ -200,6 +202,80 @@ $("mapLive").addEventListener("click",()=>{
 const tabs=[...document.querySelectorAll('.tabbar a[href^="#"]')];
 const secs=tabs.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
 if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){tabs.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}})},{rootMargin:'-45% 0px -50% 0px'});secs.forEach(s=>io.observe(s))}
+
+/* ---------- Navidad 2026: cuenta atrás, estados y fin de temporada ---------- */
+const XSTART=Date.UTC(2026,11,25,10,0,0), XEND=Date.UTC(2026,11,25,14,0,0), XHIDE=Date.UTC(2027,0,9,23,0,0);
+const xSec=$("navidad"), gSec=$("buenas-nuevas"), rsvp=document.querySelector(".x-actions .btn-gold");
+function xmasTick(){
+  if(!xSec) return;
+  const now=Date.now();
+  if(now>=XHIDE){
+    [xSec,gSec,$("hdrXmas")].forEach(el=>{if(el) el.hidden=true});
+    document.querySelectorAll('nav.main a[href="#navidad"]').forEach(a=>a.hidden=true);
+    const tab=document.querySelector(".tabbar .tab-xmas");
+    if(tab){tab.href="#videos";tab.classList.remove("tab-xmas");tab.querySelector("use").setAttribute("href","#i-play");const s=tab.querySelector("span");s.dataset.i18n="nav.videos";s.textContent=t("nav.videos")}
+    return;
+  }
+  if(rsvp) rsvp.href="https://wa.me/34624492174?text="+encodeURIComponent(t("x.msg"));
+  const done=$("xDone"), cnt=$("xCount");
+  if(now<XSTART){
+    cnt.hidden=false; done.hidden=true;
+    let s=Math.floor((XSTART-now)/1000);
+    $("xD").textContent=Math.floor(s/86400); s%=86400;
+    $("xH").textContent=pad(Math.floor(s/3600)); s%=3600;
+    $("xM").textContent=pad(Math.floor(s/60));
+    $("xS").textContent=pad(s%60);
+  }else{
+    cnt.hidden=true; done.hidden=false;
+    done.textContent=t(now<XEND?"x.live":"x.done");
+    if(rsvp) rsvp.hidden=now>=XEND;
+  }
+}
+xmasTick(); setInterval(xmasTick,1000);
+
+/* ---------- nieve sobre la sección de Navidad ---------- */
+(function(){
+  const cv=$("snow"); if(!cv||reduce) return;
+  const ctx=cv.getContext("2d"); let W=0,H=0,flakes=[],run=false,raf=0;
+  const N=()=>Math.round(Math.min(90,Math.max(35,W/16)));
+  function size(){
+    const dpr=Math.min(window.devicePixelRatio||1,2);
+    W=cv.clientWidth; H=cv.clientHeight; cv.width=W*dpr; cv.height=H*dpr; ctx.setTransform(dpr,0,0,dpr,0,0);
+    flakes=Array.from({length:N()},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*2.4+.8,v:Math.random()*.6+.35,w:Math.random()*Math.PI*2,o:Math.random()*.5+.35}));
+  }
+  function frame(){
+    ctx.clearRect(0,0,W,H);
+    for(const f of flakes){
+      f.y+=f.v; f.w+=.012; f.x+=Math.sin(f.w)*.35;
+      if(f.y>H+4){f.y=-4;f.x=Math.random()*W}
+      ctx.globalAlpha=f.o; ctx.beginPath(); ctx.arc(f.x,f.y,f.r,0,6.283); ctx.fillStyle="#fff"; ctx.fill();
+    }
+    if(run) raf=requestAnimationFrame(frame);
+  }
+  const snowObs=new IntersectionObserver(es=>{es.forEach(e=>{
+    if(e.isIntersecting&&!run){run=true;raf=requestAnimationFrame(frame)}
+    else if(!e.isIntersecting){run=false;cancelAnimationFrame(raf)}
+  })});
+  size(); snowObs.observe(cv);
+  let rt=0; window.addEventListener("resize",()=>{clearTimeout(rt);rt=setTimeout(size,200)});
+})();
+
+/* ---------- pestañas del folleto ---------- */
+const brTabs=[$("brTabEs"),$("brTabNe")].filter(Boolean);
+function brShow(i){brTabs.forEach((b,k)=>{b.setAttribute("aria-selected",k===i);b.tabIndex=k===i?0:-1;$(b.getAttribute("aria-controls")).hidden=k!==i})}
+brTabs.forEach((b,i)=>{
+  b.addEventListener("click",()=>brShow(i));
+  b.addEventListener("keydown",e=>{if(e.key==="ArrowRight"||e.key==="ArrowLeft"){const n=(i+1)%2;brShow(n);brTabs[n].focus()}});
+});
+
+/* ---------- visor de imágenes ---------- */
+const lb=$("lb"), lbImg=$("lbImg");
+document.querySelectorAll(".zoom").forEach(z=>z.addEventListener("click",()=>{
+  lbImg.src=z.dataset.full; lbImg.alt=z.dataset.alt||"";
+  if(lb.showModal){try{lb.showModal()}catch(e){lb.setAttribute("open","")}}else{lb.setAttribute("open","")}
+}));
+$("lbX").addEventListener("click",()=>lb.close?lb.close():lb.removeAttribute("open"));
+lb.addEventListener("click",e=>{if(e.target===lb) lb.close?lb.close():lb.removeAttribute("open")});
 
 /* ---------- init ---------- */
 let saved=null; try{saved=localStorage.getItem("ncb-lang")}catch(e){}
